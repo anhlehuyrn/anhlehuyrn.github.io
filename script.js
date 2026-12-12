@@ -428,7 +428,8 @@
   }
 
   document.querySelectorAll('[data-modal]').forEach((el) => {
-    el.addEventListener('click', () => {
+    el.addEventListener('click', (event) => {
+      event.preventDefault();
       openModal(el.getAttribute('data-modal'), el);
     });
   });

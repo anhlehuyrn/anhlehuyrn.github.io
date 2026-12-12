@@ -1077,40 +1077,38 @@ button:focus-visible {
   color: var(--text-secondary);
 }
 
-.school-btn {
+.school-row {
   width: 100%;
   display: flex;
   align-items: baseline;
   gap: 12px;
-  padding: 10px 8px;
-  margin: 0 -8px;
-  border: none;
+  padding: 9px 6px;
+  margin: 0 -6px;
   border-radius: var(--radius-sm);
-  background: transparent;
   color: inherit;
-  font: inherit;
-  text-align: left;
+  text-decoration: none;
   cursor: pointer;
   transition: background-color 0.16s ease, color 0.16s ease;
 }
 
-.school-btn:hover {
+.school-row:hover {
   background: var(--accent-soft);
   color: var(--text);
 }
 
-.school-cta {
+.school-arrow {
   margin-left: auto;
-  font-size: 0.76rem;
-  font-weight: 600;
+  font-size: 0.82rem;
   color: var(--accent-indigo);
-  white-space: nowrap;
+  opacity: 0;
+  transform: translate(-2px, 2px);
+  transition: opacity 0.16s ease, transform 0.16s ease;
   flex-shrink: 0;
-  opacity: 0.85;
 }
 
-.school-btn:hover .school-cta {
-  opacity: 1;
+.school-row:hover .school-arrow {
+  opacity: 0.9;
+  transform: translate(0, 0);
 }
 
 .school-year {
